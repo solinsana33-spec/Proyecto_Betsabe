@@ -1,0 +1,39 @@
+.nav-Link{
+    display: block;
+    background: gray;
+    color: #fff;
+    padding: 10px 30px;
+    text-decoration: none;
+}
+.nav-Link:hover{
+    background: black;
+}
+.nav{
+    background: gray;
+    padding: 10px;
+    display: column;
+    justify-content: space-around;
+}
+.nav-Button{
+    background: brown;
+    color: #fff;
+    padding: 10px 0;
+    width: 100%;
+    border: 2px solid #fff;
+    display: none;
+}
+    @media(max-width: 600px){
+        nav{
+            background: white;
+            flex-direction: column;
+        }
+        .nav-Link{
+    margin: 10px 0;
+    }
+    .nav-Button{
+    display: inline-block;
+    }
+    .vanish{
+    display: none;
+    }
+}

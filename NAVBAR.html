@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NAVBAR</title>
+        <link rel="stylesheet" href="NAVBAR.CSS">
+    </head>
+    <body>
+        <nav>
+            <button class="nav-Button" onclick="action()">Menu</button>
+            <a href="Tatuajes.html" class="nav-Link vanish">Tatuajes</a>
+            <a href="#" class="nav-Link vanish">Retoques</a>
+            <a href="#" class="nav-Link vanish">Piercings</a>
+            <a href="#" class="nav-Link vanish">Diseño de tatuajes</a>
+        </nav>
+
+        <script>
+            function action(){
+                console.log('Boton Funcionando')
+                var ancla = document.getElementsByClassName("nav-Link");
+                for (var i = 0; i < ancla.length; i++){
+                    ancla[i].classList.toggle("vanish");
+                }
+            }
+        </script>
+    </body>
+</html>
